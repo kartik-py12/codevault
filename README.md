@@ -1,6 +1,22 @@
-# CodeVault - DSA Submission Tracker
+<div align="center">
 
-> A full-stack platform to synchronize, track, and analyze coding practice across platforms with AI-powered mentoring and progress visualization.
+<img src="docs/images/banner.webp" width="820" alt="CodeVault: LeetCode tracker with GitHub sync">
+
+# CodeVault
+
+**Capture your LeetCode solutions, get AI notes on each one, and keep them all synced to GitHub.**
+
+![Node.js](https://img.shields.io/badge/Node.js-Express-1a1a2e?style=flat-square&logo=node.js)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-outbox%20%2B%20DLQ-1a1a2e?style=flat-square&logo=rabbitmq)
+![MongoDB](https://img.shields.io/badge/MongoDB-Redis-1a1a2e?style=flat-square&logo=mongodb)
+![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-1a1a2e?style=flat-square&logo=googlechrome)
+![Gemini](https://img.shields.io/badge/Gemini-AI%20notes-1a1a2e?style=flat-square&logo=googlegemini)
+
+<sub>Banner artwork; the running dashboard differs in details.</sub>
+
+</div>
+
+> A Chrome extension, a web dashboard and an event-driven Node.js backend: the extension captures each LeetCode submission, workers write AI notes with Gemini and commit the solution to your GitHub repo.
 
 ## Features
 
