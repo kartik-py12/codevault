@@ -8,7 +8,8 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-Express-1a1a2e?style=flat-square&logo=node.js)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-outbox%20%2B%20DLQ-1a1a2e?style=flat-square&logo=rabbitmq)
-![MongoDB](https://img.shields.io/badge/MongoDB-Redis-1a1a2e?style=flat-square&logo=mongodb)
+![MongoDB](https://img.shields.io/badge/MongoDB-data-1a1a2e?style=flat-square&logo=mongodb)
+![Redis](https://img.shields.io/badge/Redis-JWT%20blocklist-1a1a2e?style=flat-square&logo=redis)
 ![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-1a1a2e?style=flat-square&logo=googlechrome)
 ![Gemini](https://img.shields.io/badge/Gemini-AI%20notes-1a1a2e?style=flat-square&logo=googlegemini)
 
